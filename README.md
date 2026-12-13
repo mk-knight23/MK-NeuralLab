@@ -1,3 +1,5 @@
+![MK-NeuralLab — project banner](assets/banner.svg)
+
 # MK NeuralLab
 
 **AI Engineering Knowledge & Utility Platform**
