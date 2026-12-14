@@ -32,4 +32,24 @@ npm run dev
 
 ## License
 
-MIT — Built by **Qazi Musharof** — [Kazi Developer](https://www.mkazi.live)
+MIT — Built by **Kazi Musharraf** — [Kazi Musharraf](https://mkazi.live) — [AI engineering portfolio](https://devtools.mkazi.live)
+
+## Scripts
+
+| Script | Runs |
+|---|---|
+| `production` | npm run build && npm start |
+| `lint` | eslint . |
+| `dev` | vite |
+| `build` | tsc && vite build |
+| `preview` | vite preview |
+| `type-check` | tsc --noEmit |
+| `test` | vitest run |
+| `test:ui` | vitest --ui |
+| `predeploy` | npm run build |
+| `deploy` | gh-pages -d dist |
+| `lint:fix` | eslint . --fix |
+| `format` | prettier --write . |
+| `format:check` | prettier --check . |
+| `test:watch` | vitest |
+| `test:coverage` | vitest run --coverage |
